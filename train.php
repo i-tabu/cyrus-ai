@@ -55,5 +55,5 @@ if (isset($args[2]) && preg_match('/--trust=(\d+)/', $args[2], $m)) {
     $trust = intval($m[1]);
 }
 
-train($args[1], $trust);
+train($args[1], $trust, 100);
 
